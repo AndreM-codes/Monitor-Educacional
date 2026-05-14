@@ -4,7 +4,13 @@ from src.main.process_handle import start, years
 from src.models.censo_escolar_models import Estatisticas
 
 cod_municipio = [
-    3543402 # Ribeirão Preto
+    3547809,  # Santo André
+    3548708,  # São Bernardo do Campo
+    3548807,  # São Caetano do Sul
+    3513801,  # Diadema
+    3529401,  # Mauá
+    3543303,  # Ribeirão Pires
+    3544103   # Rio Grande da Serra
 ]
 
 periodo = years(2020,2024) #2020 até 2024
